@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A global technology platform connecting people to knowledge, skills, opportunities and innovation.">
+<title>Global Human Opportunity Network | Building Tomorrow</title>
+<style>
+:root{--navy:#071426;--blue:#2677f5;--cyan:#37d6e8;--white:#fff;--muted:#a9b8cb;--panel:#10233c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--navy);color:var(--white);line-height:1.6}
+header{min-height:76px;padding:15px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #20334c;position:sticky;top:0;z-index:10;background:rgba(7,20,38,.96)}
+.logo{font-size:17px;font-weight:bold;letter-spacing:1px}.logo span{color:var(--cyan)}
+nav{display:flex;gap:25px;align-items:center}nav a{color:#dce7f5;text-decoration:none;font-size:14px}nav a:hover{color:var(--cyan)}
+.menu{display:none;background:none;color:white;border:none;font-size:25px}
+.hero{min-height:590px;display:flex;align-items:center;padding:80px 9%;background:radial-gradient(ellipse at 80% 35%,#174c83 0%,transparent 45%),linear-gradient(120deg,#071426,#102c4c)}
+.hero-content{max-width:760px}.tag{color:var(--cyan);letter-spacing:3px;font-size:12px;font-weight:bold;margin-bottom:20px}
+h1{font-size:clamp(38px,7vw,70px);line-height:1.12;margin-bottom:24px}h1 span{color:var(--cyan)}
+.hero p{color:var(--muted);max-width:620px;font-size:17px;margin-bottom:30px}
+.btn{display:inline-block;background:linear-gradient(90deg,#2677f5,#23b9d7);color:white;text-decoration:none;padding:14px 25px;border-radius:7px;font-weight:bold;margin:5px 10px 5px 0}
+.btn-outline{background:transparent;border:1px solid #6a91b8}
+section{padding:80px 8%}.section-title{text-align:center;margin-bottom:45px}.section-title h2{font-size:32px;margin-bottom:12px}.section-title p{color:var(--muted)}
+.about{background:#0b1b30}.about-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px}
+.panel{background:var(--panel);padding:30px;border:1px solid #213d5b;border-radius:12px}.panel h3{color:var(--cyan);margin-bottom:15px}.panel p{color:var(--muted)}
+.meaning{margin-top:25px;text-align:center;background:linear-gradient(120deg,#102d4c,#142e4b);padding:30px;border-radius:12px;border:1px solid #244c70}.meaning h3{color:var(--cyan)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service{background:#10233c;border:1px solid #24405e;border-radius:12px;padding:28px;transition:.3s}.service:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.service .symbol{font-size:35px;margin-bottom:15px}.service h3{margin-bottom:12px}.service p{color:var(--muted)}
+.vision{text-align:center;background:linear-gradient(120deg,#12345a,#071426)}.vision h2{font-size:32px;margin-bottom:20px}.vision p{color:#c2d2e5;max-width:750px;margin:auto}
+footer{padding:35px 8%;background:#050e1b;text-align:center;border-top:1px solid #20334c}footer h3{margin-bottom:10px}footer p{color:var(--muted);font-size:13px}footer .slogan{color:var(--cyan);margin:12px 0;font-style:italic}
+@media(max-width:750px){nav{display:none;position:absolute;top:75px;left:0;width:100%;background:#0b1b30;flex-direction:column;padding:25px}nav.open{display:flex}.menu{display:block}.about-grid,.services-grid{grid-template-columns:1fr}.hero{min-height:520px;padding:65px 7%}section{padding:60px 7%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">GLOBAL <span>HUMAN</span></div>
+  <button class="menu" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+  <nav id="navigation">
+    <a href="#home" onclick="closeMenu()">Home</a><a href="#about" onclick="closeMenu()">About</a>
+    <a href="#services" onclick="closeMenu()">Our Focus</a><a href="#vision" onclick="closeMenu()">Our Vision</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-content">
+  <div class="tag">A GLOBAL TECHNOLOGY INITIATIVE</div>
+  <h1>Building a Better Future Through <span>Innovation.</span></h1>
+  <p>Connecting humanity to knowledge, opportunities and technology. Together, we can turn ideas into solutions and create a better future for generations to come.</p>
+  <a href="#about" class="btn">Discover Our Mission</a><a href="#services" class="btn btn-outline">Explore Our Focus</a>
+</div></section>
+<section class="about" id="about">
+  <div class="section-title"><h2>Who We Are</h2><p>A vision without geographical boundaries.</p></div>
+  <div class="about-grid">
+    <div class="panel"><h3>Our Mission</h3><p>To create innovative technology that makes life better, opens opportunities and solves real problems for humanity.</p></div>
+    <div class="panel"><h3>Our Vision</h3><p>To build a globally recognised technology organisation that empowers people and contributes to a better world.</p></div>
+  </div>
+  <div class="meaning"><h3>What Our Name Represents</h3>
+    <p>GLOBAL — A worldwide vision.<br>HUMAN — People are at the centre of everything.<br>OPPORTUNITY — Opening doors to a better future.<br>NETWORK — Connecting knowledge, people and solutions.</p>
+    <br><h3>Our Slogan</h3><p><strong>Innovating Today. Transforming Tomorrow.</strong></p>
+  </div>
+</section>
+<section id="services">
+  <div class="section-title"><h2>Our Areas of Innovation</h2><p>Technology with a purpose. Innovation with impact.</p></div>
+  <div class="services-grid">
+    <div class="service"><div class="symbol">🎓</div><h3>Education</h3><p>Making knowledge and learning opportunities more accessible to people around the world.</p></div>
+    <div class="service"><div class="symbol">🌍</div><h3>Global Opportunities</h3><p>Connecting people with skills development, employment and meaningful opportunities.</p></div>
+    <div class="service"><div class="symbol">💡</div><h3>Innovation</h3><p>Encouraging ideas, technology and collaboration to solve real-world challenges.</p></div>
+    <div class="service"><div class="symbol">🤖</div><h3>Artificial Intelligence</h3><p>Exploring responsible AI solutions that help people learn, work and innovate.</p></div>
+    <div class="service"><div class="symbol">🤝</div><h3>Collaboration</h3><p>Bringing people and organisations together to create meaningful solutions.</p></div>
+    <div class="service"><div class="symbol">🚀</div><h3>Human Progress</h3><p>Using technology to create opportunities and contribute to a better future.</p></div>
+  </div>
+</section>
+<section class="vision" id="vision"><h2>The Future Has No Boundaries.</h2>
+  <p>We believe that great ideas can come from anywhere. Our ambition is to create technology that gives people the tools, connections and opportunities to make a difference.</p>
+  <br><br><h3>Innovating Today. Transforming Tomorrow.</h3>
+</section>
+</main>
+<footer><h3>GLOBAL HUMAN OPPORTUNITY NETWORK</h3><p class="slogan">Innovating Today. Transforming Tomorrow.</p>
+  <p>Building technology for humanity.</p><br><p>© <span id="year"></span> Global Human Opportunity Network. All rights reserved.</p>
+  <p>Our journey begins with an idea. Our impact begins with action.</p>
+</footer>
+<script>
+function toggleMenu(){document.getElementById("navigation").classList.toggle("open")}
+function closeMenu(){document.getElementById("navigation").classList.remove("open")}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
